@@ -5,6 +5,7 @@ Looking for Elite Coins? Go test yourself in the Arena! ( /warp Arena )
 # Prestige System
 Below is a list of bonuses and when they unlock as set 
 by default in the Adventurer's Guild configuration:
+
 **Prestige | Bonus | Value**
 
 Level 1 | Health 1 | 2
