@@ -1,1 +1,1 @@
-# Welcome to the Gringor wiki!
+# Categories 
